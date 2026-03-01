@@ -1,7 +1,10 @@
-calculadora = "calculadora"
-soma = "soma" 
-subtracao = "subtração"
-multiplicacao = "multiplicação"
-divisao = "divisão"
-print(f"Bem vindo a {calculadora}, aqui você pode realizar as seguintes operações: {soma}, {subtracao}, {multiplicacao} e {divisao}")
+#calculadora 
 
+
+num1 = input ("digite o primeiro numero:")
+num2 = input ("digite o segundo numero:")
+
+
+resultado = int (num1) * int (num2)
+
+print (f"o resultado é {resultado}")
